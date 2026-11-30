@@ -11,6 +11,12 @@ Apple’s media frameworks. It runs locally as one executable.
 Requires macOS 15 or newer. The signed, notarized disk image includes the CLI,
 a sample WAV, and Quick Start instructions.
 
+## Afterglow demo
+
+![Afterglow audiogram with a moving waveform playhead and timer](examples/afterglow.gif)
+
+[Afterglow MP4 with sound](examples/afterglow.mp4)
+
 ## Build
 
 Use an Apple Silicon Mac running macOS 15 or newer with Xcode or the Xcode
@@ -41,8 +47,7 @@ a little extra silence at the end from AAC packet alignment.
 
 ## Example
 
-[Afterglow WAV](examples/afterglow.wav) is a 5.8-second synthesized clip.
-The [rendered Afterglow MP4](examples/afterglow.mp4) is a vertical example.
+Render the demo from the [sample WAV](examples/afterglow.wav).
 
 ```sh
 ./build/wav-to-mp4 --aspect vertical --title Afterglow \
