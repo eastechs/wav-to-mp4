@@ -4,6 +4,13 @@ Turn a WAV file into an MP4 with an animated waveform, a title, and a playback
 timer. The renderer comes from [Wavefield](https://wavefieldapp.com/) and uses
 Apple’s media frameworks. It runs locally as one executable.
 
+## Download for Mac
+
+[Download wav-to-mp4 for Apple Silicon (.dmg)](https://github.com/eastechs/wav-to-mp4/releases/download/v0.1.0/wav-to-mp4-0.1.0-macos-arm64.dmg)
+
+Requires macOS 15 or newer. The signed, notarized disk image includes the CLI,
+a sample WAV, and Quick Start instructions.
+
 ## Build
 
 Use an Apple Silicon Mac running macOS 15 or newer with Xcode or the Xcode
